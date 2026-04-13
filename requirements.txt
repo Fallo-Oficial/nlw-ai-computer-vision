@@ -1,0 +1,20 @@
+# Core do Projeto e Interface
+fasthtml
+python-dotenv
+
+# Visão Computacional e IA
+opencv-python
+mediapipe
+ultralytics
+torch
+torchvision
+torchaudio
+
+# Manipulação de Dados e Científico
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Processamento de Imagem adicional
+pillow

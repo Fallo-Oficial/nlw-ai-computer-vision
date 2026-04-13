@@ -1,73 +1,48 @@
-<<<<<<< HEAD
-# nlw-ai-computer-vision
-=======
-# 🚀 NLW Operator — Trilha Python: Visão Computacional
+# 👁️ Visão Computacional - NLW Operator
 
-Bem-vindo ao repositório do projeto **NLW Operator Visão Computacional**. Este workspace contém uma coleção de projetos e experimentos desenvolvidos durante a trilha Python de Visão Computacional da NLW Operator da Rocketseat, focando em Deep Learning, Reconhecimento de Gestos em tempo real e técnicas avançadas de Visão Computacional.
+Projeto focado em Deep Learning e Reconhecimento de Gestos em tempo real, utilizando modelos SOTA (State of the Art) e integração com APIs de IA Generativa.
 
 ---
 
-## 📂 Estrutura do Projeto
+## 🚀 Tecnologias Utilizadas
+- **Python 3.14+** com gerenciamento via **uv**
+- **MediaPipe & OpenCV** (Processamento de Imagem)
+- **PyTorch** (Deep Learning / LeNet-5)
+- **FastHTML** (Interface Web de alta performance)
+- **Google Gemini API** (Inteligência Artificial)
 
-Este monorepo está dividido em três módulos principais, um para cada aula:
+## 📂 Principais Funcionalidades
+1. **Reconhecimento de Gestos**: Identificação facial e de mãos via WebSockets.
+2. **Classificação de Imagens**: Implementação da arquitetura CNN LeNet-5.
+3. **Segmentação e Detecção**: Uso de YOLO e CLIPSeg para análise de objetos.
 
-### 1. [🧠 LeNet-5 MNIST](./lenet)
-Uma implementação moderna da clássica arquitetura **LeNet-5** utilizando **PyTorch** para classificação de dígitos manuscritos.
-- **Tecnologias principais**: PyTorch, Jupyter, Matplotlib.
-- **Destaques**: Camadas CNN customizadas, visualização de mapas de características (feature maps), análise de erros no dataset MNIST.
-
-### 2. [🔬 Recognition System & Lab](./recog_system)
-A "sala de máquinas" onde os modelos de gestos são treinados, junto com notebooks exploratórios para modelos SOTA (State of the Art).
-- **Tecnologias principais**: Scikit-Learn, MediaPipe, YOLO, CLIPSeg, Gemini Vision.
-- **Destaques**: Pipeline de coleta de dados customizado, scripts de treinamento de modelo e experimentação com detecção de objetos e segmentação.
-- **⚠️ Requisito**: Necessário baixar modelos do MediaPipe (veja o README do módulo).
-
-
-### 3. [🖐️ Computer Vision App](./computer_vision_app)
-Uma aplicação web de alta performance construída com **FastHTML** e **MediaPipe** para reconhecimento de gestos faciais/mãos em tempo real via WebSockets.
-- **Tecnologias principais**: FastHTML, OpenCV, MediaPipe, Scikit-Learn.
-- **Destaques**: Processamento de vídeo de baixa latência, interface interativa, monitoramento de FPS em tempo real.
-- **⚠️ Requisito**: Necessário baixar modelos do MediaPipe (veja o README do módulo).
-
-
-
----
-
-## 🛠️ Stack Tecnológica Global
-
-- **Linguagem**: ![Python](https://img.shields.io/badge/Python-3.14+-3776AB?style=flat-square&logo=python&logoColor=white)
-- **Gerenciador de Pacotes**: ![uv](https://img.shields.io/badge/uv-Package%20Manager-purple?style=flat-square)
-- **Frameworks**: FastHTML, PyTorch, MediaPipe, OpenCV, Scikit-Learn.
-- **AI/ML**: YOLO-S, CLIPSeg, Google Gemini API.
-
----
-
-## 🚀 Como Começar
-
-### Pré-requisitos
-
-Certifique-se de ter o [uv](https://github.com/astral-sh/uv) instalado. Ele é utilizado em todos os módulos para um gerenciamento de dependências rápido e confiável.
-
-### Instalação
-
-1. **Clone o repositório**:
+## 🛠️ Como Executar
+1. **Clone o repositório:**
    ```bash
-   git clone <repository-url>
-   cd nlw-2026-computer-vision
+   git clone https://github.com/Fallo-Oficial/nlw-ai-computer-vision.git
    ```
 
-2. **Explore os Módulos**:
-   Cada subpasta possui seu próprio `pyproject.toml` e ambiente. Navegue até um módulo específico para começar:
+2. **Instale as bibliotecas necessárias pelo terminal, através do comando:** 
    ```bash
-   cd computer_vision_app
-   uv sync
+   pip install -r requirements.txt
    ```
+   *ou então pelo comando:* 
+   ```bash
+   uv sync (recomendado)
+   ```
+
+3. **Execute o programa de acordo como foi feito a instalação das bibliotecas, por exemplo:**
+   ```bash
+   uv run app.py (caso tiver usado: uv sync)
+   ```
+   *ou então:*
+   ```bash
+   python app.py (se tiver usado: pip install -r requirements.txt)
+   ```
+
 
 ---
 
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins educacionais durante o **NLW Operator** da Rocketseat.
-
-*Feito com ❤️ por Arthur Kamienski*
->>>>>>> 06706b5295080f0383e6aafb2c5d7885c3ad18c7
+## 📩 Contato
+- **GitHub**: [Fallo-Oficial](https://github.com/Fallo-Oficial)
+- **LinkedIn**: [José Lucas Leite da Silva](https://www.linkedin.com/in/josé-lucas-leite-da-silva)
