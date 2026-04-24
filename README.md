@@ -44,5 +44,5 @@ Projeto focado em Deep Learning e Reconhecimento de Gestos em tempo real, utiliz
 ---
 
 ## 📩 Contato
-- **GitHub**: [Fallo-Oficial](https://github.com/Fallo-Oficial)
-- **LinkedIn**: [José Lucas Leite da Silva](https://www.linkedin.com/in/josé-lucas-leite-da-silva)
+- **GitHub**: [jlucaslds-dev](https://github.com/jlucaslds-dev)
+- **LinkedIn**: [José Lucas Leite da Silva](https://www.linkedin.com/in/jlucaslds/)
