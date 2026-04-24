@@ -2,6 +2,8 @@
 
 Projeto focado em Deep Learning e Reconhecimento de Gestos em tempo real, utilizando modelos SOTA (State of the Art) e integração com APIs de IA Generativa.
 
+Construido durante o evento **NLW Operator 2026** da [Rocketseat](https://rocketseat.com.br), ao longo das aulas do evento.
+
 ---
 
 ## 🚀 Tecnologias Utilizadas
